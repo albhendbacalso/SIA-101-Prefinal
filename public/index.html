@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Reservation System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Reservation Dashboard</h1>
+
+    <!-- ADD FORM (NO HTML VALIDATION) -->
+    <h2>Add Reservation</h2>
+
+    <form id="reservationForm" novalidate onsubmit="return false;">
+      <input id="id" placeholder="ID" />
+      <input id="name" placeholder="Name" />
+      <input id="email" placeholder="Email" />
+      <input id="date" type="date" />
+      <input id="time" type="time" />
+      <input id="service" placeholder="Service" />
+      <button type="submit">Add Reservation</button>
+    </form>
+
+    <h2>Reservations</h2>
+    <input id="searchIdInput" placeholder="Enter Reservation ID" />
+    <button onclick="searchById()">Search</button>
+    <button onclick="loadReservations()">Show All</button>
+    <div id="reservations"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

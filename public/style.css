@@ -1,0 +1,126 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f6f9;
+  color: #333;
+}
+
+/* HEADER */
+h1 {
+  background: #2c3e50;
+  color: white;
+  padding: 20px;
+  margin: 0;
+  text-align: center;
+}
+
+/* SECTIONS */
+h2 {
+  margin-top: 25px;
+  margin-left: 20px;
+  color: #2c3e50;
+}
+
+/* INPUT AREA */
+input {
+  display: block;
+  margin: 8px 20px;
+  padding: 10px;
+  width: 280px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+/* BUTTONS */
+button {
+  margin: 8px 20px;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #3498db;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+/* FORM */
+form {
+  background: white;
+  padding: 15px;
+  margin: 10px 20px;
+  width: fit-content;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* CARDS */
+#reservations {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 15px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* TEXT */
+.card p {
+  margin: 5px 0;
+}
+
+/* DELETE BUTTON */
+.card button {
+  background: #e74c3c;
+}
+
+.card button:hover {
+  background: #c0392b;
+}
+
+/* UPDATE SECTION */
+.update-box button {
+  background: #f39c12;
+  margin: 3px;
+  font-size: 12px;
+}
+
+.update-box button:hover {
+  background: #d68910;
+}
+
+/* UPDATE FORM */
+.update-form {
+  margin-top: 10px;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.update-form button {
+  background: #27ae60;
+}
+
+.update-form button:hover {
+  background: #1e8449;
+}
